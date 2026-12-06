@@ -434,6 +434,12 @@ namespace dxvk {
     { R"(\\EDF6\.exe$)", {{
       { "d3d11.enableContextLock",          "True" },
     }} },
+    /* The Outer Worlds (Epic Games Store)        *
+     * Calls GetData on the immediate context     *
+     * from several worker threads at once        */
+    { R"(\\IndianaEpicGameStore-Win64-Shipping\.exe$)", {{
+      { "d3d11.enableContextLock",          "True" },
+    }} },
     /* Kena: Bridge of Spirits: intel water       * 
      * flickering issues                          */
     { R"(\\Kena-Win64-Shipping\.exe$)", {{
